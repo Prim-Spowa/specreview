@@ -1,0 +1,26 @@
+{
+  "role": "developpeur",
+  "findings": [
+    {
+      "severity": "bloquant",
+      "category": "manque",
+      "location": "Export des commandes",
+      "message": "Le format du fichier n'est pas défini (CSV, Excel, PDF) ni le séparateur, l'encodage ou les colonnes exportées.",
+      "suggestion": "Choisir le format et lister les colonnes avec leur ordre."
+    },
+    {
+      "severity": "majeur",
+      "category": "ambiguite",
+      "location": "Scénario « export des commandes »",
+      "message": "« des commandes existantes » ne dit pas quelle période ou quel statut est exporté : toutes les commandes ou seulement certaines ?",
+      "suggestion": "Préciser les filtres (période, statut) et la valeur par défaut."
+    },
+    {
+      "severity": "majeur",
+      "category": "manque",
+      "location": "Durée de conservation des exports",
+      "message": "La durée de conservation est « à définir » : on ne sait pas si les exports sont stockés côté serveur ni combien de temps.",
+      "suggestion": "Décider si l'export est généré à la volée ou conservé, et fixer la durée."
+    }
+  ]
+}

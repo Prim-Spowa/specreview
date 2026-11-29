@@ -1,0 +1,26 @@
+{
+  "role": "utilisateur",
+  "findings": [
+    {
+      "severity": "majeur",
+      "category": "manque",
+      "location": "Export des commandes",
+      "message": "Je ne sais pas à quoi sert l'export : la partie « Je veux » et le bénéfice sont absents, je ne peux pas dire s'il couvre mon besoin de comptabilité.",
+      "suggestion": "Compléter la story avec l'action voulue et le but."
+    },
+    {
+      "severity": "majeur",
+      "category": "ambiguite",
+      "location": "Le format doit convenir à la comptabilité",
+      "message": "« convenir à la comptabilité » ne me dit pas ce que ma comptable pourra ouvrir et utiliser sans retraitement.",
+      "suggestion": "Nommer le logiciel ou le format attendu par la comptabilité."
+    },
+    {
+      "severity": "mineur",
+      "category": "cas-limite",
+      "location": "Scénario « export des commandes »",
+      "message": "Si je clique deux fois sur « exporter », je ne sais pas si j'obtiens deux fichiers ou une erreur.",
+      "suggestion": "Préciser le comportement en cas de double demande."
+    }
+  ]
+}

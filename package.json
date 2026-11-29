@@ -1,0 +1,22 @@
+{
+  "name": "specreview",
+  "version": "0.1.0",
+  "description": "Relecture de cahiers des charges et de user stories par des sous-agents sans contexte (testeur, développeur, utilisateur), avec lint déterministe et rapport fusionné.",
+  "type": "module",
+  "bin": {
+    "specreview": "dist/src/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test \"dist/test/*.test.js\"",
+    "specreview": "node dist/src/cli.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
