@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.svg" alt="Logo specreview" width="96" height="96">
+</p>
+
 # SpecReview
 
 **Relecture de cahiers des charges et de user stories par des relecteurs sans contexte, avant d'écrire une ligne de code.**
